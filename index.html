@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>রেজিস্ট্রেশন | জাহাজমারা উচ্চ বিদ্যালয় সুবর্ণ জয়ন্তী</title>
+    <style>
+        body {
+            font-family: 'Hind Siliguri', sans-serif;
+            background: linear-gradient(135deg, #e0f2f1 0%, #b2dfdb 100%);
+            margin: 0;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 650px;
+            margin: auto;
+            background: #fff;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+        .header {
+            text-align: center;
+            border-bottom: 2px solid #00796b;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+        }
+        .header h1 {
+            color: #00796b;
+            font-size: 28px;
+            margin: 0;
+        }
+        .header p {
+            color: #555;
+            font-size: 18px;
+            margin-top: 10px;
+        }
+        .section-title {
+            background: #00796b;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 5px;
+            margin-top: 25px;
+            margin-bottom: 15px;
+            font-size: 18px;
+        }
+        .form-group {
+            margin-bottom: 18px;
+        }
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #333;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            box-sizing: border-box;
+            font-size: 16px;
+        }
+        input:focus {
+            outline: none;
+            border-color: #00796b;
+            box-shadow: 0 0 5px rgba(0,121,107,0.3);
+        }
+        .payment-info {
+            background: #fff9c4;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 5px solid #fbc02d;
+            margin-bottom: 20px;
+            font-size: 14px;
+        }
+        .btn-submit {
+            width: 100%;
+            padding: 15px;
+            background-color: #00796b;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 20px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+            margin-top: 20px;
+        }
+        .btn-submit:hover {
+            background-color: #004d40;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #666;
+            font-size: 14px;
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>জাহাজমারা উচ্চ বিদ্যালয়</h1>
+        <p>সুবর্ণ জয়ন্তী ও পুনর্মিলনী উৎসব - ২০২৬</p>
+    </div>
+
+    <form action="#" method="POST">
+        <div class="section-title">ব্যক্তিগত তথ্য</div>
+        
+        <div class="form-group">
+            <label>আপনার নাম:</label>
+            <input type="text" placeholder="পুরো নাম লিখুন" required>
+        </div>
+
+        <div class="form-row" style="display: flex; gap: 15px;">
+            <div class="form-group" style="flex: 1;">
+                <label>এসএসসি ব্যাচ:</label>
+                <input type="number" placeholder="উদা: ১৯৯৫" required>
+            </div>
+            <div class="form-group" style="flex: 1;">
+                <label>রক্তের গ্রুপ:</label>
+                <select>
+                    <option>নির্বাচন করুন</option>
+                    <option>A+</option><option>A-</option>
+                    <option>B+</option><option>B-</option>
+                    <option>O+</option><option>O-</option>
+                    <option>AB+</option><option>AB-</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label>পেশা:</label>
+            <input type="text" placeholder="বর্তমান পেশা ও কর্মস্থল">
+        </div>
+
+        <div class="form-group">
+            <label>সাথী/গেস্ট সংখ্যা (যদি থাকে):</label>
+            <input type="number" value="0" min="0">
+        </div>
+
+        <div class="section-title">যোগাযোগ ও পেমেন্ট</div>
+
+        <div class="form-group">
+            <label>মোবাইল নম্বর (বিকাশসহ):</label>
+            <input type="tel" placeholder="০১৭xxxxxxxx" required>
+        </div>
+
+        <div class="payment-info">
+            <strong>পেমেন্ট নির্দেশনা:</strong> <br>
+            বিকাশ (Personal): 01618818914 নম্বরে নির্ধারিত ফি পাঠিয়ে দিন। <br>
+            ট্রানজেকশন আইডি (TrxID) নিচে ইনপুট দিন।
+        </div>
+
+        <div class="form-group">
+            <label>বিকাশ/নগদ TrxID:</label>
+            <input type="text" placeholder="ABC123XYZ" required>
+        </div>
+
+        <div class="form-group">
+            <label>আপনার ছবি আপলোড করুন:</label>
+            <input type="file" accept="image/*">
+        </div>
+
+        <button type="submit" class="btn-submit">রেজিস্ট্রেশন নিশ্চিত করুন</button>
+    </form>
+
+    <div class="footer">
+        আয়োজনে: জাহাজমারা উচ্চ বিদ্যালয় প্রাক্তন ছাত্র পরিষদ <br>
+        যোগাযোগ: 01734596665
+    </div>
+</div>
+
+</body>
+</html>
+<div class="developer-credit">
+        <p>ডিজাইন ও ডেভেলপমেন্টে: <strong>Mahi Chowdhury</strong></p>
+        <div class="developer-info">
+            📞 01618818914 | ✉️ <a href="mailto:mahichowdhury1816@gmail.com">mahichowdhury1816@gmail.com</a>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
